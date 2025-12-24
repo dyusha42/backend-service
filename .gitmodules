@@ -1,0 +1,3 @@
+[submodule "mobi"]
+	path = mobi
+	url = https://github.com/dyusha42/mobi.git
